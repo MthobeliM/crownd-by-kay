@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(Images/5.jpg);
+    background-size: cover;
+    color: #333;
+}
+.wrapper{
+    margin: 0 15px;
+}
+
+.form-box{
+    width: 400px;
+    background: #111;
+    padding: 40px;
+    border-radius: 12px;
+    margin: 100px auto;
+    text-align: center;
+    color: white;
+    display: none;
+
+
+}
+.form-box h1{
+    color: white;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.sub-text{
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* INPUT BOX */
+
+.input-box{
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-box input{
+   width: 100%;
+    padding: 14px 14px 14px 45px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: white;
+    outline: none;
+}
+
+.input-box input::placeholder{
+    color: #ffffff;
+    
+}
+
+.input-box i{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffffff;
+}
+
+.input-box i:first-child{
+    left: 15px;
+}
+
+.toggle-password{
+    right: 15px;
+    cursor: pointer;
+}
+
+/* FORGOT PASSWORD */
+
+.forgot-password{
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.forgot-password a{
+    color: #d4a24c;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* BUTTON */
+
+.auth-btn{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #d4a24c;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-btn:hover{
+    opacity: 0.9;
+}
+
+/* DIVIDER */
+
+.divider{
+    margin: 25px 0;
+    text-align: center;
+    position: relative;
+}
+
+.divider span{
+    background: transparent;
+    color: #aaa;
+    padding: 0 10px;
+    font-size: 13px;
+}
+
+/* SOCIAL LOGIN */
+
+.social-login{
+    display: flex;
+    gap: 12px;
+}
+
+.social-login button{
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.google-btn{
+    background: white;
+    color: black;
+}
+
+.facebook-btn{
+    background: #1877f2;
+    color: white;
+}
+
+.social-login button:hover{
+    transform: translateY(-2px);
+}
+
+/* SWITCH FORM */
+
+.switch-form{
+    text-align: center;
+    margin-top: 20px;
+    color: #ccc;
+}
+
+.switch-form a{
+    color: #4613dd;
+    text-decoration: none;
+}
+.form-box.active{
+    display: block;
+}
+h1{
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p{
+font-size: 14.5px;
+text-align: center;
+margin-bottom: 10px;
+}
+p a{
+    color: #7494ec;
+    text-decoration: none;
+}
+p a:hover{
+    text-decoration: underline;
+}
+
+.error-message{
+    padding: 12px;
+    background: #f8d7da;
+    border-radius: 6px;
+    font-size: 16px;
+    color: #a42834;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.forgot-container{
+    width: 400px;
+    background: #111;
+    padding: 40px;
+    border-radius: 12px;
+    margin: 100px auto;
+    text-align: center;
+    color: white;
+}
+
+.forgot-container h2{
+    margin-bottom: 15px;
+    color: #d4a24c;
+}
+
+.forgot-container p{
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.inputBox{
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.inputBox i{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #d4a24c;
+}
+
+.inputBox input{
+    width: 100%;
+    padding: 14px 14px 14px 45px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: white;
+    outline: none;
+}
+
+.forgot-container button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background: #d4a24c;
+    color: black;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.forgot-container button:hover{
+    opacity: 0.85;
+}
+
+.back-login{
+    display: inline-block;
+    margin-top: 20px;
+    color: #d4a24c;
+    text-decoration: none;
+}

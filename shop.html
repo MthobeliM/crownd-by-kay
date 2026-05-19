@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>SHOP | CROWN'D BY KAY</title>
+</head>
+<body>
+     <div class="top-bar">
+        <div class="top-left">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Johannesburg, South Africa</span>
+        </div>
+
+        <div class="top-center">
+            FREE DELIVERY ON ORDERS OVER R1500
+        </div>
+
+        <div class="top-right">
+            <a href="#"><i class="fa-solid fa-phone"></i>+27 63 958 8074</a>
+            <a href="#"><i class="fa-solid fa-envelope"></i> info@crowndbykay.co.za</a>
+
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+<!-- NAVBAR -->
+    <header class="navbar">
+        
+        <div class="logo">
+            <img src="Images/CROWND (21).png" alt="Logo">
+        </div>
+
+        <!-- NAV LINKS -->
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="shop.html" class="active">SHOP</a>
+            <a href="appointments.html">APPOINTMENT</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </nav>
+
+        <!-- NAV ICONS -->
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass" id="searchToggle"></i>
+            
+             <div class="profile-container">
+                <i class="fa-regular fa-user" id="profileIcon"></i>
+                <div class="profile-dropdown" id="profileDropdown">
+                    <a href="#">My Account</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Wishlist</a>
+                    <a href="loginRegister.html">Login / Logout</a>
+                </div>
+            </div>
+
+            <div class="cart-container">
+                <i class="fa-solid fa-bag-shopping" id="cartIcon"></i>
+                <span class="cart-count" id="cartCount">0</span>
+
+                <div class="cart-dropdown" id="cartDropdown">
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+        </div>
+        <!--HIDDEN SEARCH BAR-->
+        <div class="search-box" id="searchBox">
+            <input type="text" placeholder="Search products...">
+        </div>
+
+    </header>
+
+    <div class="headingContainer">
+        <p>SHOP HAIR</p>
+        <span class="subtext">
+            Luxury hair crafted for every queen
+        </span>
+    </div>
+    <div class="shopContent">
+
+        <!-- FILTER SIDEBAR -->
+        <div class="filterContainer">
+
+        <h2>FILTER BY</h2>
+
+        <!-- CATEGORY -->
+        <div class="filterSection">
+
+            <div class="filterTitle">
+                <h3>CATEGORY</h3>
+                <span class="toggleBtn">-</span>
+            </div>
+
+            <div class="filterContent">
+
+                <label><input type="checkbox"> All Wigs</label>
+                <label><input type="checkbox"> Lace Front Wigs</label>
+                <label><input type="checkbox"> Curly Wigs</label>
+                <label><input type="checkbox"> Straight Wigs</label>
+                <label><input type="checkbox"> Bob Wigs</label>
+
+            </div>
+
+        </div>
+
+        <!-- TEXTURE -->
+        <div class="filterSection">
+
+            <div class="filterTitle">
+                <h3>TEXTURE</h3>
+                <span class="toggleBtn">+</span>
+            </div>
+
+            <div class="filterContent hidden">
+
+                <label><input type="checkbox"> Straight</label>
+                <label><input type="checkbox"> Body Wave</label>
+                <label><input type="checkbox"> Deep Wave</label>
+                <label><input type="checkbox"> Curly</label>
+
+            </div>
+
+        </div>
+
+        <!-- LENGTH -->
+        <div class="filterSection">
+
+            <div class="filterTitle">
+                <h3>LENGTH</h3>
+                <span class="toggleBtn">+</span>
+            </div>
+
+            <div class="filterContent hidden">
+
+                <label><input type="checkbox"> 10 Inch</label>
+                <label><input type="checkbox"> 14 Inch</label>
+                <label><input type="checkbox"> 20 Inch</label>
+                <label><input type="checkbox"> 28 Inch</label>
+
+            </div>
+
+        </div>
+
+        <!-- PRICE -->
+        <div class="filterSection">
+
+            <div class="filterTitle">
+                <h3>PRICE</h3>
+                <span class="toggleBtn">+</span>
+            </div>
+
+            <div class="filterContent hidden">
+
+                <input type="range" min="500" max="5000">
+
+                <div class="priceRange">
+                    <p>R500</p>
+                    <p>R5000</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <button class="filterBtn">
+            APPLY FILTERS
+        </button>
+
+    </div>
+    <div class="productsSection">
+
+        <!-- TOP BAR -->
+        <div class="productsTop">
+
+            <p>Showing 12 Products</p>
+
+            <select>
+                <option>Sort By</option>
+                <option>Newest</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+            </select>
+
+        </div>
+
+        <!-- PRODUCTS GRID -->
+        <div class="productsGrid">
+
+            <!-- PRODUCT CARD -->
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/1.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Body Wave Wig</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2500</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT CARD -->
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/2.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Straight Lace Wig</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+
+                    <p class="price">R3200</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+
+            <!-- PRODUCT CARD -->
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+            <div class="productCard">
+
+                <div class="productImage">
+                    <img src="Images/3.jpeg" alt="">
+                </div>
+
+                <div class="productInfo">
+
+                    <h3>Curly Lace Front</h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="price">R2800</p>
+
+                    <button>ADD TO CART</button>
+
+                </div>
+
+            </div>
+
+        </div>
+        </div>
+    </div>
+    <footer class="footer">
+
+        <div class="footerContainer">
+
+            <!-- BRAND -->
+            <div class="footerSection">
+                <h2>CROWN'D BY KAY</h2>
+
+                <p>
+                    Luxury wigs and professional hair services crafted for every queen.
+                </p>
+
+                <div class="footerSocials">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footerSection">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="appointments.html">Book Appointment</a>
+                <a href="#">Gallery</a>
+                <a href="#">About Us</a>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footerSection">
+
+                <h3>Contact</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Johannesburg, South Africa
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +27 63 958 8074
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    info@crowndbykay.co.za
+                </p>
+
+            </div>
+
+            <!-- NEWSLETTER -->
+            <div class="footerSection">
+
+                <h3>Newsletter</h3>
+
+                <p>
+                    Subscribe for exclusive offers and hair updates.
+                </p>
+
+                <div class="newsletterBox">
+
+                    <input type="email" placeholder="Enter your email">
+
+                    <button>
+                        Subscribe
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footerBottom">
+            <p>
+                © 2026 CROWN'D BY KAY. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
